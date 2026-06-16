@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0a0a0a">
+    <meta name="description" content="FlashSale - Lightning deals on premium electronics">
+    <title>FlashSale ⚡</title>
+    <link rel="manifest" href="/manifest.json">
+    <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icons/icon-192.png">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="/" class="logo" onclick="navigate(event, '/')">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L3 14h6l-1 8 10-12h-6l1-8z"/></svg>
+                FlashSale
+            </a>
+            <nav class="nav-links" id="navLinks"></nav>
+        </div>
+    </header>
+
+    <!-- Main content area - swapped by router -->
+    <main id="app"></main>
+
+    <footer id="siteFooter">
+        <div class="footer-inner">
+            <div class="footer-col"><h4>⚡ FlashSale</h4><p>Lightning deals on premium electronics.</p></div>
+            <div class="footer-col"><h4>Categories</h4><div id="footerCategories"></div></div>
+            <div class="footer-col"><h4>Support</h4><a href="#">Contact Us</a><a href="#">Shipping Info</a><a href="#">Returns</a><a href="#">FAQ</a></div>
+            <div class="footer-col"><h4>Contact</h4><p>📧 sales@flashsale.co.ke</p><p>📞 +254 700 000 000</p><p>📍 Nairobi, Kenya</p></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 <span class="bolt">FlashSale ⚡</span></p></div>
+    </footer>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/router.js"></script>
+</body>
+</html>

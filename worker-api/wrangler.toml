@@ -1,0 +1,8 @@
+name = "flashsale-api"
+main = "src/index.ts"
+compatibility_date = "2025-06-16"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "flashsale-db"
+database_id = "182cb1fd-bd1e-43e1-8a52-10de911af8fa"
